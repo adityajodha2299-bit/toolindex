@@ -1,0 +1,17 @@
+[
+  {
+    "name": "uv",
+    "category": "python",
+    "description": "Fast Python package installer and resolver"
+  },
+  {
+    "name": "fnm",
+    "category": "node",
+    "description": "Fast Node.js version manager"
+  },
+  {
+    "name": "ruff",
+    "category": "python",
+    "description": "Extremely fast Python linter"
+  }
+]
